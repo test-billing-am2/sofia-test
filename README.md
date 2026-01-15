@@ -1,4 +1,3 @@
 # sofia-test
 
-pr 1iosaddjfsrdg
-lolllllll
+This is my test repo
